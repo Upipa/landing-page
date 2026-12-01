@@ -1,5 +1,33 @@
 [
   {
+    "objectID": "about.html#chi-siamo",
+    "href": "about.html#chi-siamo",
+    "title": "Indicare Salute Lab",
+    "section": "Chi siamo",
+    "text": "Chi siamo\nIl progetto IndiCARE Salute, promosso da U.P.I.P.A. nel 2014, è nato con l’obiettivo di introdurre nelle strutture associate sistemi di qualità orientati al miglioramento continuo.\n\nGli strumenti principali sono:\n\nla misurazione e la valutazione delle prestazioni sanitarie attraverso indicatori;\nla comparazione con gli esiti di sistema;\nla pianificazione e l’attuazione di interventi mirati per ottimizzare l’organizzazione e le risorse disponibili."
+  },
+  {
+    "objectID": "about.html#le-tappe-principali",
+    "href": "about.html#le-tappe-principali",
+    "title": "Indicare Salute Lab",
+    "section": "Le tappe principali",
+    "text": "Le tappe principali\n\n2016 - Il sistema di monitoraggio si amplia grazie alla collaborazione con l’A.P.S.P. Residenza Valle dei Laghi di Cavedine, che aveva avviato un progetto analogo di raccolta e analisi di indicatori.\nPer rendere il monitoraggio più efficiente, i due progetti si uniscono, dando vita a un set unitario di indicatori clinico-assistenziali, inizialmente articolato in 7 aree.\nOggi - Le aree monitorate sono diventate 9, con un approccio che unisce attenzione ai processi ed esiti clinici con la qualità della vita delle persone accolte.\nDal 2024 - La collaborazione con l’A.P.S.P. di Cavedine si conclude e U.P.I.P.A. sviluppa una piattaforma interna, interamente gestita, per garantire continuità e innovazione. Il progetto IndiCARE Salute si trasforma così in IndiCARE Salute Lab."
+  },
+  {
+    "objectID": "about.html#lo-sguardo-al-futuro",
+    "href": "about.html#lo-sguardo-al-futuro",
+    "title": "Indicare Salute Lab",
+    "section": "Lo sguardo al futuro",
+    "text": "Lo sguardo al futuro\nIl percorso intrapreso punta non solo a raccogliere dati, ma a trasformarli in informazioni utili e comprensibili per ogni organizzazione.\n\nAttraverso analisi condivise e strumenti di lettura sempre più efficaci, IndiCARE Salute Lab intende supportare gli enti aderenti nella riflessione, nella pianificazione e nel miglioramento continuo della qualità della presa in carico.\n\n\n\n        \n        Contattaci\n    \n\n\n\n\n\n\n\n\nAl fine di assicurare la validità e la rigorosità del progetto, è stato nominato un comitato scientifico, organo di riferimento per gli aspetti scientifici e metodologici.\n\nComitato scientifico\n\n\n\n\n\n\n\n\n\nDott.ssa Eleonora Negri\n\n\n\nResponsabile Servizio Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\nDott. Emanuele Torri\n\n\n\nDirettore Servizio Governance Clinica, Azienda Provinciale per i Servizi Sanitari.\n\n\n\n\n\n\nDott.ssa Marianna Baggia\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Marco Pagani\n\n\n\nMedico specializzato in geriatria e gerontologia e in Medicina fisica e riabilitazione, geriatra, responsabile scientifico del servizio.\n\n\n\n\n\n\nDott. Massimo Giordani\n\n\n\nDirettore generale di U.p.i.p.a.\n\n\n\n\n\n\nDott. Ivan Marino\n\n\n\nReferente Area Statistico-Informatica di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Massimiliano Vario\n\n\n\nDipartimento Salute e Politiche Sociali\n\n\n\n\n\n\nDott.ssa Antonella Arlanch\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a."
+  },
+  {
+    "objectID": "about.html#comitato-scientifico",
+    "href": "about.html#comitato-scientifico",
+    "title": "Indicare Salute Lab",
+    "section": "Comitato scientifico",
+    "text": "Comitato scientifico\n\n\n\n\n\n\n\n\n\nDott.ssa Eleonora Negri\n\n\n\nResponsabile Servizio Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\nDott. Emanuele Torri\n\n\n\nDirettore Servizio Governance Clinica, Azienda Provinciale per i Servizi Sanitari.\n\n\n\n\n\n\nDott.ssa Marianna Baggia\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Marco Pagani\n\n\n\nMedico specializzato in geriatria e gerontologia e in Medicina fisica e riabilitazione, geriatra, responsabile scientifico del servizio.\n\n\n\n\n\n\nDott. Massimo Giordani\n\n\n\nDirettore generale di U.p.i.p.a.\n\n\n\n\n\n\nDott. Ivan Marino\n\n\n\nReferente Area Statistico-Informatica di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Massimiliano Vario\n\n\n\nDipartimento Salute e Politiche Sociali\n\n\n\n\n\n\nDott.ssa Antonella Arlanch\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a."
+  },
+  {
     "objectID": "index.html#indicare-salute",
     "href": "index.html#indicare-salute",
     "title": "Indicare Salute Lab",
@@ -33,33 +61,5 @@
     "title": "Indicare Salute Lab",
     "section": "Indicatori sviluppati",
     "text": "Indicatori sviluppati"
-  },
-  {
-    "objectID": "about.html#chi-siamo",
-    "href": "about.html#chi-siamo",
-    "title": "Indicare Salute Lab",
-    "section": "Chi siamo",
-    "text": "Chi siamo\nIl progetto IndiCARE Salute, promosso da U.P.I.P.A. nel 2014, è nato con l’obiettivo di introdurre nelle strutture associate sistemi di qualità orientati al miglioramento continuo.\n\nGli strumenti principali sono:\n\nla misurazione e la valutazione delle prestazioni sanitarie attraverso indicatori;\nla comparazione con gli esiti di sistema;\nla pianificazione e l’attuazione di interventi mirati per ottimizzare l’organizzazione e le risorse disponibili."
-  },
-  {
-    "objectID": "about.html#le-tappe-principali",
-    "href": "about.html#le-tappe-principali",
-    "title": "Indicare Salute Lab",
-    "section": "Le tappe principali",
-    "text": "Le tappe principali\n\n2016 - Il sistema di monitoraggio si amplia grazie alla collaborazione con l’A.P.S.P. Residenza Valle dei Laghi di Cavedine, che aveva avviato un progetto analogo di raccolta e analisi di indicatori.\nPer rendere il monitoraggio più efficiente, i due progetti si uniscono, dando vita a un set unitario di indicatori clinico-assistenziali, inizialmente articolato in 7 aree.\nOggi - Le aree monitorate sono diventate 9, con un approccio che unisce attenzione ai processi ed esiti clinici con la qualità della vita delle persone accolte.\nDal 2024 - La collaborazione con l’A.P.S.P. di Cavedine si conclude e U.P.I.P.A. sviluppa una piattaforma interna, interamente gestita, per garantire continuità e innovazione. Il progetto IndiCARE Salute si trasforma così in IndiCARE Salute Lab."
-  },
-  {
-    "objectID": "about.html#lo-sguardo-al-futuro",
-    "href": "about.html#lo-sguardo-al-futuro",
-    "title": "Indicare Salute Lab",
-    "section": "Lo sguardo al futuro",
-    "text": "Lo sguardo al futuro\nIl percorso intrapreso punta non solo a raccogliere dati, ma a trasformarli in informazioni utili e comprensibili per ogni organizzazione.\n\nAttraverso analisi condivise e strumenti di lettura sempre più efficaci, IndiCARE Salute Lab intende supportare gli enti aderenti nella riflessione, nella pianificazione e nel miglioramento continuo della qualità della presa in carico.\n\n\n\n        \n        Contattaci\n    \n\n\n\n\n\n\n\n\nAl fine di assicurare la validità e la rigorosità del progetto, è stato nominato un comitato scientifico, organo di riferimento per gli aspetti scientifici e metodologici.\n\nComitato scientifico\n\n\n\n\n\n\n\n\n\nDott.ssa Eleonora Negri\n\n\n\nResponsabile Servizio Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\nDott. Emanuele Torri\n\n\n\nDirettore Servizio Governance Clinica, Azienda Provinciale per i Servizi Sanitari.\n\n\n\n\n\n\nDott.ssa Marianna Baggia\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Marco Pagani\n\n\n\nMedico specializzato in geriatria e gerontologia e in Medicina fisica e riabilitazione, geriatra, responsabile scientifico del servizio.\n\n\n\n\n\n\nDott. Massimo Giordani\n\n\n\nDirettore generale di U.p.i.p.a.\n\n\n\n\n\n\nDott. Ivan Marino\n\n\n\nReferente Area Statistico-Informatica di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Massimiliano Vario\n\n\n\nDipartimento Salute e Politiche Sociali\n\n\n\n\n\n\nDott.ssa Antonella Arlanch\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a."
-  },
-  {
-    "objectID": "about.html#comitato-scientifico",
-    "href": "about.html#comitato-scientifico",
-    "title": "Indicare Salute Lab",
-    "section": "Comitato scientifico",
-    "text": "Comitato scientifico\n\n\n\n\n\n\n\n\n\nDott.ssa Eleonora Negri\n\n\n\nResponsabile Servizio Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\nDott. Emanuele Torri\n\n\n\nDirettore Servizio Governance Clinica, Azienda Provinciale per i Servizi Sanitari.\n\n\n\n\n\n\nDott.ssa Marianna Baggia\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Marco Pagani\n\n\n\nMedico specializzato in geriatria e gerontologia e in Medicina fisica e riabilitazione, geriatra, responsabile scientifico del servizio.\n\n\n\n\n\n\nDott. Massimo Giordani\n\n\n\nDirettore generale di U.p.i.p.a.\n\n\n\n\n\n\nDott. Ivan Marino\n\n\n\nReferente Area Statistico-Informatica di U.p.i.p.a.\n\n\n\n\n\n\n\n\n\n\nDott. Massimiliano Vario\n\n\n\nDipartimento Salute e Politiche Sociali\n\n\n\n\n\n\nDott.ssa Antonella Arlanch\n\n\n\nArea Formazione, Ricerca e Sviluppo di U.p.i.p.a."
   }
 ]
